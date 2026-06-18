@@ -191,3 +191,7 @@ selangkah/
 │   └── submission.php     # Form pengajuan destinasi
 └── index.php              # Halaman beranda
 ```
+
+```
+📸 Screenshot Tampilan Aplikasi
+_Sudah disertakan semuanya di dalam ppt yang dikumpulkan di e-learning_
